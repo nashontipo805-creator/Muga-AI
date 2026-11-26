@@ -1,0 +1,2 @@
+# Muga-AI
+Binary trading 
